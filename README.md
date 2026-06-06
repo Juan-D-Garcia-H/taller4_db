@@ -44,7 +44,7 @@ Se descargan 200 criptomonedas con los siguientes campos:
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/Juan-D-Garcia-H/taller4_db.git
 cd taller4_db
 ```
 ### 2. Crear entorno virtual
